@@ -1,0 +1,1 @@
+{"schema_version":1,"task_id":"20261201-081436.636868200-session--bash-94","job_id":"bash-94","session_id":"20261201-081436.636868200-session","state":"cancelled","runtime_state":"exited","runtime_lease_until":"0001-01-01T00:00:00Z","version":5,"created_at":"2026-12-02T15:54:43.589995+08:00","updated_at":"2026-12-02T15:55:01.0480342+08:00","error_code":"job_failed"}

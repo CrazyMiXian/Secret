@@ -1,0 +1,1 @@
+{"schema_version":1,"task_id":"20261201-081436.636868200-session--bash-7","job_id":"bash-7","session_id":"20261201-081436.636868200-session","state":"failed","runtime_state":"exited","runtime_lease_until":"0001-01-01T00:00:00Z","version":2,"created_at":"2026-12-01T17:10:24.8827771+08:00","updated_at":"2026-12-01T17:10:27.4313895+08:00","error_code":"job_failed"}
